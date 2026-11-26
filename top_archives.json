@@ -3167,6 +3167,22 @@
   ]
  },
  {
+  "name": "London Chess Classic 2026: Masters",
+  "tour": "wCiCBmw1",
+  "channel": "chess24",
+  "keywords": [
+   "london chess classic 2026: masters"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "oV0G8gQar1Q",
+    "label": "chess24"
+   }
+  ],
+  "start": 1795622400000
+ },
+ {
   "name": "Total Chess World Championship Tour Pilot 2026 | Finals",
   "tour": "6PTzCQFL",
   "channel": "chess24",
