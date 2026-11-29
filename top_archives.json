@@ -3167,6 +3167,27 @@
   ]
  },
  {
+  "name": "London Chess Classic 2026: Swiss",
+  "tour": "2E2GEqyC",
+  "channel": "chess24",
+  "keywords": [
+   "london chess classic 2026: swiss"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "7Ow2PzoM6Wo",
+    "label": "chess24"
+   },
+   {
+    "round": 3,
+    "id": "uKLvcejRsmY",
+    "label": "chess24"
+   }
+  ],
+  "start": 1795795200000
+ },
+ {
   "name": "London Chess Classic 2026: Masters",
   "tour": "wCiCBmw1",
   "channel": "chess24",
@@ -3182,6 +3203,16 @@
    {
     "round": 2,
     "id": "v3qSQaJ6zCo",
+    "label": "chess24"
+   },
+   {
+    "round": 3,
+    "id": "7Ow2PzoM6Wo",
+    "label": "chess24"
+   },
+   {
+    "round": 4,
+    "id": "uKLvcejRsmY",
     "label": "chess24"
    }
   ],
