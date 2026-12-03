@@ -3193,6 +3193,11 @@
     "round": 6,
     "id": "0kyuYlV2VPk",
     "label": "chess24"
+   },
+   {
+    "round": 7,
+    "id": "qVjAKmQ9Vps",
+    "label": "chess24"
    }
   ],
   "start": 1795795200000
@@ -3233,6 +3238,11 @@
    {
     "round": 6,
     "id": "0kyuYlV2VPk",
+    "label": "chess24"
+   },
+   {
+    "round": 7,
+    "id": "qVjAKmQ9Vps",
     "label": "chess24"
    }
   ],
