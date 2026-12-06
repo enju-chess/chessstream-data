@@ -3167,6 +3167,23 @@
   ]
  },
  {
+  "name": "London Chess Classic 2026: Super Rapidplay",
+  "tour": "1V1OT8Fs",
+  "channel": "chess24",
+  "keywords": [
+   "london chess classic 2026: super rapidplay"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "k5iKzmD5Bdw",
+    "label": "chess24",
+    "toRound": 5
+   }
+  ],
+  "start": 1796472000000
+ },
+ {
   "name": "London Chess Classic 2026: Swiss",
   "tour": "2E2GEqyC",
   "channel": "chess24",
