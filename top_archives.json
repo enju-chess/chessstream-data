@@ -3179,6 +3179,12 @@
     "id": "k5iKzmD5Bdw",
     "label": "chess24",
     "toRound": 5
+   },
+   {
+    "round": 6,
+    "id": "eXtf_-ach7k",
+    "label": "chess24",
+    "toRound": 10
    }
   ],
   "start": 1796472000000
