@@ -3167,6 +3167,33 @@
   ]
  },
  {
+  "name": "FIDE World Chess Championship 2026",
+  "channel": "チェス夫婦",
+  "keywords": [
+   "world chess championship 2026"
+  ],
+  "tour": "qfkdt8mn",
+  "lang": "ja",
+  "start": 1795528800000,
+  "videos": [
+   {
+    "round": 2,
+    "id": "sJjvh0GP4so",
+    "label": "チェス夫婦"
+   },
+   {
+    "round": 4,
+    "id": "KRRel5dF2q0",
+    "label": "チェス夫婦"
+   },
+   {
+    "round": 6,
+    "id": "TsgvJDPp_u4",
+    "label": "チェス夫婦"
+   }
+  ]
+ },
+ {
   "name": "London Chess Classic 2026: Super Rapidplay",
   "tour": "1V1OT8Fs",
   "channel": "chess24",
@@ -3290,6 +3317,147 @@
    }
   ],
   "start": 1795622400000
+ },
+ {
+  "name": "FIDE World Chess Championship 2026",
+  "tour": "qfkdt8mn",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world chess championship 2026"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "7dyXiy2kWsw",
+    "label": "FIDE"
+   },
+   {
+    "round": 1,
+    "id": "TDx2DGiBGhc",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 2,
+    "id": "i_0ELvDXYQc",
+    "label": "FIDE"
+   },
+   {
+    "round": 2,
+    "id": "Q303vJR9W3E",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 3,
+    "id": "AejT5f8bDgM",
+    "label": "FIDE"
+   },
+   {
+    "round": 3,
+    "id": "fmRMkVhvtOU",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 4,
+    "id": "FTA2RC71GgA",
+    "label": "FIDE"
+   },
+   {
+    "round": 4,
+    "id": "Lo6D8bNtpgs",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 5,
+    "id": "eQTmpq8rhLA",
+    "label": "FIDE"
+   },
+   {
+    "round": 5,
+    "id": "0VB0swYk1eg",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 6,
+    "id": "Ez4Ii3u3zko",
+    "label": "FIDE"
+   },
+   {
+    "round": 6,
+    "id": "1jp9m-wZcOU",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 7,
+    "id": "Wx08h8PiLt0",
+    "label": "FIDE"
+   },
+   {
+    "round": 7,
+    "id": "OwHXUs0XzgE",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 8,
+    "id": "DbemZLFUagw",
+    "label": "FIDE"
+   },
+   {
+    "round": 8,
+    "id": "uug5I9Pt93I",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 9,
+    "id": "kI9zG8m0g-I",
+    "label": "FIDE"
+   },
+   {
+    "round": 9,
+    "id": "GyM4Kw8q2l8",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 10,
+    "id": "rNsWm9EYMSQ",
+    "label": "FIDE"
+   },
+   {
+    "round": 10,
+    "id": "xTKJ_xawAsY",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 11,
+    "id": "M0q7Ut0mKX0",
+    "label": "FIDE"
+   },
+   {
+    "round": 11,
+    "id": "KnE6aMc0Tdg",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 12,
+    "id": "NcHVyO4Eg-Q",
+    "label": "FIDE"
+   },
+   {
+    "round": 12,
+    "id": "UFQuL70rNwg",
+    "label": "FIDE 解説"
+   },
+   {
+    "round": 13,
+    "id": "aGN2HJmBmEA",
+    "label": "FIDE"
+   },
+   {
+    "round": 13,
+    "id": "KCZ0bBfUfyI",
+    "label": "FIDE 解説"
+   }
+  ],
+  "start": 1795528800000
  },
  {
   "name": "Total Chess World Championship Tour Pilot 2026 | Finals",
@@ -9356,6 +9524,62 @@
   "start": 1754932200000
  },
  {
+  "name": "Chennai Grand Masters 2025 | Masters",
+  "tour": "AT6gq5Uq",
+  "channel": "chess24",
+  "keywords": [
+   "chennai grand masters 2025 | masters"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "QI35OiAo5HU",
+    "label": "chess24"
+   },
+   {
+    "round": 2,
+    "id": "HssYWQ5fpWI",
+    "label": "chess24"
+   },
+   {
+    "round": 3,
+    "id": "CqrOTUnbgR8",
+    "label": "chess24"
+   },
+   {
+    "round": 4,
+    "id": "7J5cymn2KFk",
+    "label": "chess24"
+   },
+   {
+    "round": 5,
+    "id": "ErnW0DRAMdU",
+    "label": "chess24"
+   },
+   {
+    "round": 6,
+    "id": "g5aanWcbUrI",
+    "label": "chess24"
+   },
+   {
+    "round": 7,
+    "id": "9TGZFFi_v3U",
+    "label": "chess24"
+   },
+   {
+    "round": 8,
+    "id": "PDJKtvpf6-s",
+    "label": "chess24"
+   },
+   {
+    "round": 9,
+    "id": "yB_-xIn5d1E",
+    "label": "chess24"
+   }
+  ],
+  "start": 1754559000000
+ },
+ {
   "name": "FIDE Women's World Cup 2025 | Finals",
   "tour": "OX9co2G6",
   "channel": "FIDE",
@@ -14807,6 +15031,72 @@
   "start": 1698241500000
  },
  {
+  "name": "FIDE Women's Grand Swiss 2023",
+  "tour": "iSgc00KJ",
+  "channel": "chess24",
+  "keywords": [
+   "fide women's grand swiss 2023"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "yowFGDbiFE8",
+    "label": "chess24"
+   },
+   {
+    "round": 2,
+    "id": "yBHGz1YwE7I",
+    "label": "chess24"
+   },
+   {
+    "round": 3,
+    "id": "1G2VNOY7Ln0",
+    "label": "chess24"
+   },
+   {
+    "round": 4,
+    "id": "qRpsSVb_AUM",
+    "label": "chess24"
+   },
+   {
+    "round": 5,
+    "id": "MGTIMNGLWhk",
+    "label": "chess24"
+   },
+   {
+    "round": 6,
+    "id": "Zx9CTpt9kc4",
+    "label": "chess24"
+   },
+   {
+    "round": 7,
+    "id": "ed4eUJe69sY",
+    "label": "chess24"
+   },
+   {
+    "round": 8,
+    "id": "oLp0R8CvMQg",
+    "label": "chess24"
+   },
+   {
+    "round": 9,
+    "id": "zM1Yb93u4V8",
+    "label": "chess24"
+   },
+   {
+    "round": 10,
+    "id": "BG7-Qi_UKj0",
+    "label": "chess24"
+   },
+   {
+    "round": 11,
+    "id": "j5mIie6lP1A",
+    "label": "chess24"
+   }
+  ],
+  "start": 1698241500000
+ },
+ {
   "name": "FIDE Grand Swiss 2023",
   "tour": "4iQF8XHP",
   "channel": "FIDE",
@@ -14837,6 +15127,35 @@
    }
   ],
   "start": 1694781000000
+ },
+ {
+  "name": "World Rapid Team Championship 2023",
+  "tour": "reGUDqjy",
+  "channel": "FIDE",
+  "keywords": [
+   "world rapid team championship 2023"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "25bPhnrg9wc",
+    "label": "FIDE",
+    "toRound": 4
+   },
+   {
+    "round": 5,
+    "id": "uFQSH6EavQg",
+    "label": "FIDE",
+    "toRound": 8
+   },
+   {
+    "round": 9,
+    "id": "QNIi-yq6FYk",
+    "label": "FIDE",
+    "toRound": 12
+   }
+  ],
+  "start": 1693049400000
  },
  {
   "name": "FIDE World Cup 2023 Open Section",
@@ -16204,6 +16523,87 @@
    }
   ],
   "start": 1668949200000
+ },
+ {
+  "name": "Meltwater Champions Chess Tour Finals 2022",
+  "tour": "ZHyIdsWW",
+  "channel": "chess24",
+  "keywords": [
+   "meltwater champions chess tour finals 2022"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "US2muJ8i398",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 1,
+    "id": "GgseASACYAU",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 2,
+    "id": "cSCPzIGvFUs",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 2,
+    "id": "sA6NG_ULdqg",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 3,
+    "id": "SHqshX1TEP8",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 3,
+    "id": "jKoRO_4IFzE",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 4,
+    "id": "EQRQhfbKobc",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 4,
+    "id": "DyVcD45TP0Q",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 5,
+    "id": "FRmwnL_-t4s",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 5,
+    "id": "xwd1ck0gfmQ",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 6,
+    "id": "c8gWEKeBPYI",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 6,
+    "id": "pkcTpysA1b0",
+    "label": "chess24（2）"
+   },
+   {
+    "round": 7,
+    "id": "e5fYVq6wIos",
+    "label": "chess24（1）"
+   },
+   {
+    "round": 7,
+    "id": "EHUau3uWzBM",
+    "label": "chess24（2）"
+   }
+  ],
+  "start": 1668456000000
  },
  {
   "name": "2022 Fall Chess Classic A group",

@@ -3165,5 +3165,32 @@
     ]
    }
   ]
+ },
+ {
+  "name": "FIDE World Chess Championship 2026",
+  "channel": "チェス夫婦",
+  "keywords": [
+   "world chess championship 2026"
+  ],
+  "tour": "qfkdt8mn",
+  "lang": "ja",
+  "start": 1795528800000,
+  "videos": [
+   {
+    "round": 2,
+    "id": "sJjvh0GP4so",
+    "label": "チェス夫婦"
+   },
+   {
+    "round": 4,
+    "id": "KRRel5dF2q0",
+    "label": "チェス夫婦"
+   },
+   {
+    "round": 6,
+    "id": "TsgvJDPp_u4",
+    "label": "チェス夫婦"
+   }
+  ]
  }
 ]
