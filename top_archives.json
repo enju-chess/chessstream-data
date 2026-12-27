@@ -3194,6 +3194,108 @@
   ]
  },
  {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Women",
+  "tour": "ZgU5O7qM",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "kxg_BK1879w",
+    "label": "chess24",
+    "toRound": 4
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Open | Boards 31+",
+  "tour": "TJVFnFcL",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | open | boards 31+"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "kxg_BK1879w",
+    "label": "chess24",
+    "toRound": 5
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Open | Boards 1-30",
+  "tour": "wUgQa6Qd",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | open | boards 1-30"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "kxg_BK1879w",
+    "label": "chess24",
+    "toRound": 5
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Women",
+  "tour": "ZgU5O7qM",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "WOWxRM3y0bs",
+    "label": "FIDE",
+    "toRound": 4
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Open | Boards 31+",
+  "tour": "TJVFnFcL",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | open | boards 31+"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "WOWxRM3y0bs",
+    "label": "FIDE",
+    "toRound": 5
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Open | Boards 1-30",
+  "tour": "wUgQa6Qd",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | rapid | open | boards 1-30"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "WOWxRM3y0bs",
+    "label": "FIDE",
+    "toRound": 5
+   }
+  ],
+  "start": 1798283100000
+ },
+ {
   "name": "London Chess Classic 2026: Super Rapidplay",
   "tour": "1V1OT8Fs",
   "channel": "chess24",
