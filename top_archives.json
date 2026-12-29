@@ -3212,6 +3212,12 @@
     "id": "hKnClhUtqbE",
     "label": "chess24",
     "toRound": 8
+   },
+   {
+    "round": 9,
+    "id": "Sz4uJFxbvcg",
+    "label": "chess24",
+    "toRound": 11
    }
   ],
   "start": 1798283100000
@@ -3235,6 +3241,12 @@
     "id": "hKnClhUtqbE",
     "label": "chess24",
     "toRound": 9
+   },
+   {
+    "round": 10,
+    "id": "Sz4uJFxbvcg",
+    "label": "chess24",
+    "toRound": 13
    }
   ],
   "start": 1798283100000
@@ -3258,6 +3270,12 @@
     "id": "hKnClhUtqbE",
     "label": "chess24",
     "toRound": 9
+   },
+   {
+    "round": 10,
+    "id": "Sz4uJFxbvcg",
+    "label": "chess24",
+    "toRound": 13
    }
   ],
   "start": 1798283100000
@@ -3281,6 +3299,12 @@
     "id": "Ns6UZ07gCu8",
     "label": "FIDE",
     "toRound": 8
+   },
+   {
+    "round": 9,
+    "id": "nags05nEWSs",
+    "label": "FIDE",
+    "toRound": 11
    }
   ],
   "start": 1798283100000
@@ -3304,6 +3328,12 @@
     "id": "Ns6UZ07gCu8",
     "label": "FIDE",
     "toRound": 9
+   },
+   {
+    "round": 10,
+    "id": "nags05nEWSs",
+    "label": "FIDE",
+    "toRound": 13
    }
   ],
   "start": 1798283100000
@@ -3327,6 +3357,12 @@
     "id": "Ns6UZ07gCu8",
     "label": "FIDE",
     "toRound": 9
+   },
+   {
+    "round": 10,
+    "id": "nags05nEWSs",
+    "label": "FIDE",
+    "toRound": 13
    }
   ],
   "start": 1798283100000
