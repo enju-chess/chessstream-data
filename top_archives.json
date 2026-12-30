@@ -3194,6 +3194,108 @@
   ]
  },
  {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Blitz | Stage 1 | Women",
+  "tour": "rsPSCskS",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | blitz | stage 1 | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "OvYH2YddClI",
+    "label": "chess24",
+    "toRound": 10
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 1 | Open | Boards 31+",
+  "tour": "at3BwiaH",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 1 | open | boards 31+"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "OvYH2YddClI",
+    "label": "chess24",
+    "toRound": 13
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 1 | Open | Boards 1-30",
+  "tour": "6IfWO9Z4",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 1 | open | boards 1-30"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "OvYH2YddClI",
+    "label": "chess24",
+    "toRound": 13
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 | Blitz | Stage 1 | Women",
+  "tour": "rsPSCskS",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 | blitz | stage 1 | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "0l4ua2QnSM8",
+    "label": "FIDE",
+    "toRound": 10
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 1 | Open | Boards 31+",
+  "tour": "at3BwiaH",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 1 | open | boards 31+"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "0l4ua2QnSM8",
+    "label": "FIDE",
+    "toRound": 13
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 1 | Open | Boards 1-30",
+  "tour": "6IfWO9Z4",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 1 | open | boards 1-30"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "0l4ua2QnSM8",
+    "label": "FIDE",
+    "toRound": 13
+   }
+  ],
+  "start": 1798542120000
+ },
+ {
   "name": "FIDE World Rapid & Blitz Championships 2026 | Rapid | Women",
   "tour": "ZgU5O7qM",
   "channel": "chess24",
