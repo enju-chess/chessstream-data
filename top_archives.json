@@ -3194,6 +3194,131 @@
   ]
  },
  {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 2 | Open",
+  "tour": "PVuyLaQd",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 2 | open"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "CIohvfdAtnY",
+    "label": "chess24",
+    "toRound": 2
+   }
+  ],
+  "start": 1798641120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 2 | Open",
+  "tour": "PVuyLaQd",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 2 | open"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "ny_njHua2Zw",
+    "label": "FIDE（1）",
+    "toRound": 2
+   },
+   {
+    "round": 1,
+    "id": "6CQRuEtpllw",
+    "label": "FIDE（2）"
+   },
+   {
+    "round": 1,
+    "id": "PvSPo0ywe1g",
+    "label": "FIDE（3）"
+   },
+   {
+    "round": 1,
+    "id": "24CHLVVNIsQ",
+    "label": "FIDE（4）"
+   },
+   {
+    "round": 2,
+    "id": "TeLNE281Qtw",
+    "label": "Magnus Carlsen vs Ediz Gurel",
+    "players": [
+     "Magnus Carlsen",
+     "Ediz Gurel"
+    ]
+   }
+  ],
+  "start": 1798641120000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 2 | Women",
+  "tour": "ohoeQnUv",
+  "channel": "chess24",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 2 | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "CIohvfdAtnY",
+    "label": "chess24",
+    "toRound": 2
+   }
+  ],
+  "start": 1798640220000
+ },
+ {
+  "name": "FIDE World Rapid & Blitz Championships 2026 Blitz | Stage 2 | Women",
+  "tour": "ohoeQnUv",
+  "channel": "FIDE",
+  "keywords": [
+   "fide world rapid & blitz championships 2026 blitz | stage 2 | women"
+  ],
+  "videos": [
+   {
+    "round": 1,
+    "id": "ny_njHua2Zw",
+    "label": "FIDE（1）",
+    "toRound": 2
+   },
+   {
+    "round": 1,
+    "id": "6CQRuEtpllw",
+    "label": "FIDE（2）"
+   },
+   {
+    "round": 1,
+    "id": "PvSPo0ywe1g",
+    "label": "FIDE（3）"
+   },
+   {
+    "round": 1,
+    "id": "24CHLVVNIsQ",
+    "label": "FIDE（4）"
+   },
+   {
+    "round": 1,
+    "id": "0tGBBwQgf7o",
+    "label": "Zhu Jiner vs Tan Zhongyi",
+    "players": [
+     "Zhu Jiner",
+     "Tan Zhongyi"
+    ]
+   },
+   {
+    "round": 2,
+    "id": "762-NEynkTo",
+    "label": "Zhu Jiner vs Bodhana Sivanandan",
+    "players": [
+     "Zhu Jiner",
+     "Bodhana Sivanandan"
+    ]
+   }
+  ],
+  "start": 1798640220000
+ },
+ {
   "name": "FIDE World Rapid & Blitz Championships 2026 | Blitz | Stage 1 | Women",
   "tour": "rsPSCskS",
   "channel": "chess24",
@@ -3206,6 +3331,12 @@
     "id": "OvYH2YddClI",
     "label": "chess24",
     "toRound": 10
+   },
+   {
+    "round": 11,
+    "id": "CIohvfdAtnY",
+    "label": "chess24",
+    "toRound": 15
    }
   ],
   "start": 1798542120000
@@ -3223,6 +3354,12 @@
     "id": "OvYH2YddClI",
     "label": "chess24",
     "toRound": 13
+   },
+   {
+    "round": 14,
+    "id": "CIohvfdAtnY",
+    "label": "chess24",
+    "toRound": 19
    }
   ],
   "start": 1798542120000
@@ -3240,6 +3377,12 @@
     "id": "OvYH2YddClI",
     "label": "chess24",
     "toRound": 13
+   },
+   {
+    "round": 14,
+    "id": "CIohvfdAtnY",
+    "label": "chess24",
+    "toRound": 19
    }
   ],
   "start": 1798542120000
@@ -3257,6 +3400,26 @@
     "id": "0l4ua2QnSM8",
     "label": "FIDE",
     "toRound": 10
+   },
+   {
+    "round": 11,
+    "id": "ny_njHua2Zw",
+    "label": "FIDE",
+    "toRound": 15
+   },
+   {
+    "round": 15,
+    "id": "6CQRuEtpllw",
+    "label": "FIDE"
+   },
+   {
+    "round": 15,
+    "id": "0tGBBwQgf7o",
+    "label": "Zhu Jiner vs Tan Zhongyi",
+    "players": [
+     "Zhu Jiner",
+     "Tan Zhongyi"
+    ]
    }
   ],
   "start": 1798542120000
@@ -3274,6 +3437,28 @@
     "id": "0l4ua2QnSM8",
     "label": "FIDE",
     "toRound": 13
+   },
+   {
+    "round": 14,
+    "id": "ny_njHua2Zw",
+    "label": "FIDE",
+    "toRound": 19
+   },
+   {
+    "round": 18,
+    "id": "6CQRuEtpllw",
+    "label": "FIDE",
+    "toRound": 19
+   },
+   {
+    "round": 19,
+    "id": "PvSPo0ywe1g",
+    "label": "FIDE（1）"
+   },
+   {
+    "round": 19,
+    "id": "24CHLVVNIsQ",
+    "label": "FIDE（2）"
    }
   ],
   "start": 1798542120000
@@ -3291,6 +3476,28 @@
     "id": "0l4ua2QnSM8",
     "label": "FIDE",
     "toRound": 13
+   },
+   {
+    "round": 14,
+    "id": "ny_njHua2Zw",
+    "label": "FIDE",
+    "toRound": 19
+   },
+   {
+    "round": 18,
+    "id": "6CQRuEtpllw",
+    "label": "FIDE",
+    "toRound": 19
+   },
+   {
+    "round": 19,
+    "id": "PvSPo0ywe1g",
+    "label": "FIDE（1）"
+   },
+   {
+    "round": 19,
+    "id": "24CHLVVNIsQ",
+    "label": "FIDE（2）"
    }
   ],
   "start": 1798542120000
